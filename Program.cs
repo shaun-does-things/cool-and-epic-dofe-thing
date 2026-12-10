@@ -39,6 +39,10 @@ namespace HelloWorld
       Console.WriteLine("Student age: " + studentAge);
       Console.WriteLine("Student fee: " + studentFee);
       Console.WriteLine("Student grade: " + studentGrade);
+      var evilNum = 5; // auto selected variable type :3
+      // "var score;" would be evil n shii because it would be unassigned and throw an error
+      /* "var beans = 56;" would be fine unless
+      "var beans = 5.6" because thats a float and not an int */
     }
   }
 }
