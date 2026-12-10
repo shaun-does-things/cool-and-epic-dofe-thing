@@ -9,7 +9,7 @@ namespace HelloWorld
       Console.WriteLine("Hello World!");
       // peanemis
       Console.WriteLine("I am Learning C#"); //also peanemis
-      string pean = "peanemis";
+      const string pean = "peanemis";
       Console.WriteLine(pean);
       /* multiline
       peanemis */
@@ -21,6 +21,24 @@ namespace HelloWorld
       Console.Write("I will print on the same line.");
       Console.WriteLine("I will print on the next line.");
       Console.Write("However, I will print on the same line as the previous line.");
+      string name = "John";
+      Console.WriteLine("Hello " + name);
+      int x, y, z;
+      x = y = z = 50;
+      Console.WriteLine(z);
+      // Student data
+      string studentName = "Bartholomew";
+      int studentId = 15;
+      int studentAge = 23;
+      double studentFee = 75.25;
+      char studentGrade = 'B';
+
+      // Print variables
+      Console.WriteLine("Student name: " + studentName);
+      Console.WriteLine("Student ID: " + studentId);
+      Console.WriteLine("Student age: " + studentAge);
+      Console.WriteLine("Student fee: " + studentFee);
+      Console.WriteLine("Student grade: " + studentGrade);
     }
   }
 }
