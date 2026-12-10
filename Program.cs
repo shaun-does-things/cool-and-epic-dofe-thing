@@ -20,6 +20,7 @@ namespace HelloWorld
       Console.Write("Hello World! ");
       Console.Write("I will print on the same line.");
       Console.WriteLine("I will print on the next line.");
+      Console.Write("However, I will print on the same line as the previous line.");
     }
   }
 }
